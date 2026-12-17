@@ -1,8 +1,8 @@
 {
   "package": "studio.snip",
-  "version": "3.0",
-  "code": 13,
-  "bytes": 82514643,
-  "sha256": "7aaca8503000eb1af9676403161ffad6a05faddef4586e36616be413bc833a6f",
-  "notes": "Snip is now Snip It. Tap the Cut to record and tap again to save. Listen mode keeps up to 90 seconds ready. Turn on Hands-free to use “Snip it” and “Snip that”. Preview the four sounds and vibrations in Settings → Listening. Tap Selection in the editor for exact times, then Save & share. Your existing clips and preferences stay in place when you update."
+  "version": "3.1",
+  "code": 14,
+  "bytes": 96404248,
+  "sha256": "74db7ad9bd23072782aed13a58924ee674b1cd588386212df5fb8a12dddbc6bc",
+  "notes": "Snip It now labels speakers in English transcripts on your phone. Tap a name to rename that speaker throughout the clip. Tap the words to listen or the pencil to correct a line. For older transcripts, choose Find speakers and review before saving. Clear voices with pauses work best. Check the labels before sharing, especially when voices overlap."
 }

@@ -1,8 +1,8 @@
 {
   "package": "studio.snip",
-  "version": "2.3.1",
-  "code": 12,
+  "version": "3.0",
+  "code": 13,
   "bytes": 82514643,
-  "sha256": "20c8e5a5021d582276f2efd6044f98c19bb9632868bb3b229bc991a4509f2acc",
-  "notes": "Open Settings → Share Snip to send a friend the latest Android download link through WhatsApp or another app. You choose who receives it. Only the invitation and public link are shared."
+  "sha256": "7aaca8503000eb1af9676403161ffad6a05faddef4586e36616be413bc833a6f",
+  "notes": "Snip is now Snip It. Tap the Cut to record and tap again to save. Listen mode keeps up to 90 seconds ready. Turn on Hands-free to use “Snip it” and “Snip that”. Preview the four sounds and vibrations in Settings → Listening. Tap Selection in the editor for exact times, then Save & share. Your existing clips and preferences stay in place when you update."
 }

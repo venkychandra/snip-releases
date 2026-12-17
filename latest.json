@@ -1,0 +1,8 @@
+{
+  "package": "studio.snip",
+  "version": "2.3",
+  "code": 11,
+  "bytes": 82514643,
+  "sha256": "11fad0c900cc67fa8c3465bcadf3d70ab54fc548ed9e80fe96a202e8636e784e",
+  "notes": "Snip can now check for updates and download them without a GitHub account. A dot on Settings lets you know when a new version is available. Open Settings → About Snip to check manually or turn automatic checks off. Android will ask before installing."
+}

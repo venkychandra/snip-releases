@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.7",
-  "code": 20,
-  "bytes": 117954505,
-  "sha256": "ea6d6b0783ab9c0deef7ca88ba9082bed4f467b796a42dc63801772587a429ab",
-  "notes": "Meet Melody, the new face of Snip It. Look for the orange slash and mint sound waves on your home screen. The same mark comes alive as you listen and record.\n\nTap the sphere to start recording. Tap again to save. If you prefer Eclipse, it’s still available in Settings under Capture style.",
+  "version": "3.8",
+  "code": 21,
+  "bytes": 117966793,
+  "sha256": "9dddbf87c22dffb77becc610f530a7f8b82ccea6d7ec0266b4844b49463d79fd",
+  "notes": "Start a transcript and carry on. You can use Snip It, switch apps or lock your phone. English transcription stays on your device.\n\nIn My clips, a clock means queued. Tap the progress ring to check or cancel a transcription. The notepad appears when the text is ready.\n\nSnip It pauses transcription while you record and resumes when you finish. If you transcribe a clip again, your saved text stays untouched until you choose Save.",
   "arm64": {
-    "bytes": 98820969,
-    "sha256": "fe4e9dcd421f7f32ec370e5c405b4f4d96a0541ab2e1c54dccc4fac4696551dd"
+    "bytes": 98833257,
+    "sha256": "ddce1849cbabc55a9a0b6471878fce467cbde8914e492e43ef86af6dfd449b44"
   }
 }

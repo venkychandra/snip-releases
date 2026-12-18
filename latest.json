@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.4",
-  "code": 17,
-  "bytes": 105583832,
-  "sha256": "e88d8577a14cbe6eb28a93a394fc8f9b11738052a4acb125e1f49bde9d6ab605",
-  "notes": "Snip It can remember corrections you approve. Open a transcript and tap Transcribe again to type or dictate a correction offline. Review each suggestion before saving. Manage up to 12 saved words or corrections in Settings → My vocabulary. Whisper hints are optional and off by default. Your recordings and existing transcripts stay in place when you update.",
+  "version": "3.5",
+  "code": 18,
+  "bytes": 117937897,
+  "sha256": "4fe0dda563f1b4ffe70f0b8c97c5b00f9c8e05e44c08810d50f0ed0789b32f26",
+  "notes": "My clips opens in Index, with Sleeves for artwork and Studio for waveform playback. Change the default in Settings or switch tabs. Snip It remembers your last choice.\n\nOn-device audio recognition tags clips as Speech, Music, Mixed or Other. Tap a tag to change it or return to Automatic. Filter your library or search titles and saved transcripts. No audio leaves your phone for tagging.",
   "arm64": {
-    "bytes": 92860781,
-    "sha256": "b81129e4de87fd8053338c9087061fdfa87c24081f645f681074718c840ada22"
+    "bytes": 98804361,
+    "sha256": "7681f95eb255cc7a0fb19d644160c8596f0f3b6ab13aa7e87df1b10e0389850d"
   }
 }

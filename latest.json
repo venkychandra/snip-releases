@@ -1,8 +1,8 @@
 {
   "package": "studio.snip",
-  "version": "3.1",
-  "code": 14,
-  "bytes": 96404248,
-  "sha256": "74db7ad9bd23072782aed13a58924ee674b1cd588386212df5fb8a12dddbc6bc",
-  "notes": "Snip It now labels speakers in English transcripts on your phone. Tap a name to rename that speaker throughout the clip. Tap the words to listen or the pencil to correct a line. For older transcripts, choose Find speakers and review before saving. Clear voices with pauses work best. Check the labels before sharing, especially when voices overlap."
+  "version": "3.2",
+  "code": 15,
+  "bytes": 149464280,
+  "sha256": "49e716c5bbd1f7e7b7c652f5462eb3e5ab96bb40510343af3c7ceda470ff4b2c",
+  "notes": "Snip It now uses Whisper Base.en to transcribe English on your phone, even offline. New transcripts are editable text without speaker labels. Your saved transcripts and labels stay intact. Open one and tap Transcribe again to preview a fresh version. Only Save replaces the original. Review names and quiet passages before sharing. Hands-free commands still work as before."
 }

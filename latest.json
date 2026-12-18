@@ -1,8 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.2",
-  "code": 15,
-  "bytes": 149464280,
-  "sha256": "49e716c5bbd1f7e7b7c652f5462eb3e5ab96bb40510343af3c7ceda470ff4b2c",
-  "notes": "Snip It now uses Whisper Base.en to transcribe English on your phone, even offline. New transcripts are editable text without speaker labels. Your saved transcripts and labels stay intact. Open one and tap Transcribe again to preview a fresh version. Only Save replaces the original. Review names and quiet passages before sharing. Hands-free commands still work as before."
+  "version": "3.3",
+  "code": 16,
+  "bytes": 105567448,
+  "sha256": "b1c2b56a08795698a053227525e5380eebdb79f379f243f3405215481df6143d",
+  "notes": "Snip It now takes up less space. The smaller ARM64 download keeps Whisper Base.en, offline hands-free commands and your existing clips and transcripts. Choose the universal download if you’re unsure which version your phone needs. Install as an update and keep Snip It installed.",
+  "arm64": {
+    "bytes": 92848493,
+    "sha256": "34e0f7a75f100c97ac4c959c8f1c1d7e2edd24178d7dcc6477f7abe59837bb85"
+  }
 }

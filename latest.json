@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.3",
-  "code": 16,
-  "bytes": 105567448,
-  "sha256": "b1c2b56a08795698a053227525e5380eebdb79f379f243f3405215481df6143d",
-  "notes": "Snip It now takes up less space. The smaller ARM64 download keeps Whisper Base.en, offline hands-free commands and your existing clips and transcripts. Choose the universal download if you’re unsure which version your phone needs. Install as an update and keep Snip It installed.",
+  "version": "3.4",
+  "code": 17,
+  "bytes": 105583832,
+  "sha256": "e88d8577a14cbe6eb28a93a394fc8f9b11738052a4acb125e1f49bde9d6ab605",
+  "notes": "Snip It can remember corrections you approve. Open a transcript and tap Transcribe again to type or dictate a correction offline. Review each suggestion before saving. Manage up to 12 saved words or corrections in Settings → My vocabulary. Whisper hints are optional and off by default. Your recordings and existing transcripts stay in place when you update.",
   "arm64": {
-    "bytes": 92848493,
-    "sha256": "34e0f7a75f100c97ac4c959c8f1c1d7e2edd24178d7dcc6477f7abe59837bb85"
+    "bytes": 92860781,
+    "sha256": "b81129e4de87fd8053338c9087061fdfa87c24081f645f681074718c840ada22"
   }
 }

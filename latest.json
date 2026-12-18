@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.6",
-  "code": 19,
-  "bytes": 117946089,
-  "sha256": "17e218dacc2b747d880410b75c926e0b51ad51419787d6d2a50ccd28ab60c177",
-  "notes": "Find clips by date in Index, Sleeves and Studio. Each clip shows its local save date and time. Clips saved in the same minute also show seconds.\n\nTap a day heading to see just that day, or open All dates to pick a day or date range. Dots mark days with matching clips. Combine dates with category filters and transcript search.",
+  "version": "3.7",
+  "code": 20,
+  "bytes": 117954505,
+  "sha256": "ea6d6b0783ab9c0deef7ca88ba9082bed4f467b796a42dc63801772587a429ab",
+  "notes": "Meet Melody, the new face of Snip It. Look for the orange slash and mint sound waves on your home screen. The same mark comes alive as you listen and record.\n\nTap the sphere to start recording. Tap again to save. If you prefer Eclipse, it’s still available in Settings under Capture style.",
   "arm64": {
-    "bytes": 98816649,
-    "sha256": "47f6ec7cb4c3cd334a4179af67e400fd40174574594a15e081f74a942c96cc31"
+    "bytes": 98820969,
+    "sha256": "fe4e9dcd421f7f32ec370e5c405b4f4d96a0541ab2e1c54dccc4fac4696551dd"
   }
 }

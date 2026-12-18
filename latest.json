@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.5",
-  "code": 18,
-  "bytes": 117937897,
-  "sha256": "4fe0dda563f1b4ffe70f0b8c97c5b00f9c8e05e44c08810d50f0ed0789b32f26",
-  "notes": "My clips opens in Index, with Sleeves for artwork and Studio for waveform playback. Change the default in Settings or switch tabs. Snip It remembers your last choice.\n\nOn-device audio recognition tags clips as Speech, Music, Mixed or Other. Tap a tag to change it or return to Automatic. Filter your library or search titles and saved transcripts. No audio leaves your phone for tagging.",
+  "version": "3.6",
+  "code": 19,
+  "bytes": 117946089,
+  "sha256": "17e218dacc2b747d880410b75c926e0b51ad51419787d6d2a50ccd28ab60c177",
+  "notes": "Find clips by date in Index, Sleeves and Studio. Each clip shows its local save date and time. Clips saved in the same minute also show seconds.\n\nTap a day heading to see just that day, or open All dates to pick a day or date range. Dots mark days with matching clips. Combine dates with category filters and transcript search.",
   "arm64": {
-    "bytes": 98804361,
-    "sha256": "7681f95eb255cc7a0fb19d644160c8596f0f3b6ab13aa7e87df1b10e0389850d"
+    "bytes": 98816649,
+    "sha256": "47f6ec7cb4c3cd334a4179af67e400fd40174574594a15e081f74a942c96cc31"
   }
 }

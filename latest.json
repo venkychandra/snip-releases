@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.8",
-  "code": 21,
-  "bytes": 117966793,
-  "sha256": "9dddbf87c22dffb77becc610f530a7f8b82ccea6d7ec0266b4844b49463d79fd",
-  "notes": "Start a transcript and carry on. You can use Snip It, switch apps or lock your phone. English transcription stays on your device.\n\nIn My clips, a clock means queued. Tap the progress ring to check or cancel a transcription. The notepad appears when the text is ready.\n\nSnip It pauses transcription while you record and resumes when you finish. If you transcribe a clip again, your saved text stays untouched until you choose Save.",
+  "version": "3.9",
+  "code": 22,
+  "bytes": 117979193,
+  "sha256": "e3e7336135b4430ce3fc29d0647f57463a42e88c140c5ae7d1afe8ab5cd15d37",
+  "notes": "With Hands-free on in Listen mode, say “Hey Snip” and wait for the beep. Within four seconds, say “Record” to start, “Stop” to finish and save, or “Save” to keep the last 90 seconds without interrupting a recording. Say “Hey Snip” before each command. This replaces “Snip it” and “Snip that”.\n\nMy clips opens in Studio by default. Tap Play to listen or the row to trim. Choose Index in Settings for a compact list. Sleeves is retired.\n\nThe Cut is now the only recording sphere. Your colours and appearance stay the same.",
   "arm64": {
-    "bytes": 98833257,
-    "sha256": "ddce1849cbabc55a9a0b6471878fce467cbde8914e492e43ef86af6dfd449b44"
+    "bytes": 98845657,
+    "sha256": "f0f7ed668f610e21d8cab1571ea039f4342179a02247ae25813b5ac49919ea50"
   }
 }

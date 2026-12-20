@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.0",
-  "code": 23,
+  "version": "4.1",
+  "code": 24,
   "bytes": 128059505,
-  "sha256": "69b668c6b67cec5df6674925a739fac89b680042575087a7de08fe42915a79e5",
-  "notes": "Hold the sphere to turn listening and “Hey Snip” on or off together. Tap to start or finish recording. Tap the glowing logo to save up to the last 90 seconds, even during a recording.\n\nChoose Microphone or Device audio directly. While listening, the mic recognises commands offline with either source. Say “Hey Snip”, wait for the beep, then say “Record”, “Stop” or “Save”.\n\nTap Play at the top for A Day of Moments, a new offline guide. Listening pauses during the guide, clip playback, editing and transcript reading.",
+  "sha256": "d1668c67e6017d0aed166b927b615793d689125edc526758bc569d435eb6e48b",
+  "notes": "Snip It now uses two CPU threads for offline transcription to leave more room for other work on your phone. The English speech model stays the same.\n\nSee how long transcription has been running, even before the first words are ready. Longer clips also show a percentage as the app works through the audio. The timer pauses while you record.",
   "arm64": {
     "bytes": 108925969,
-    "sha256": "c3ef11d7dc6cfa4c774631f88d6bf92857ab414a0e719807458eda848f00d6a8"
+    "sha256": "73e889b4dff194bc5c208d1dc44e3aba4006fd3109bc63f1177a40ecbff42899"
   }
 }

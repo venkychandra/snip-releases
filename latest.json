@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "3.9",
-  "code": 22,
-  "bytes": 117979193,
-  "sha256": "e3e7336135b4430ce3fc29d0647f57463a42e88c140c5ae7d1afe8ab5cd15d37",
-  "notes": "With Hands-free on in Listen mode, say “Hey Snip” and wait for the beep. Within four seconds, say “Record” to start, “Stop” to finish and save, or “Save” to keep the last 90 seconds without interrupting a recording. Say “Hey Snip” before each command. This replaces “Snip it” and “Snip that”.\n\nMy clips opens in Studio by default. Tap Play to listen or the row to trim. Choose Index in Settings for a compact list. Sleeves is retired.\n\nThe Cut is now the only recording sphere. Your colours and appearance stay the same.",
+  "version": "4.0",
+  "code": 23,
+  "bytes": 128059505,
+  "sha256": "69b668c6b67cec5df6674925a739fac89b680042575087a7de08fe42915a79e5",
+  "notes": "Hold the sphere to turn listening and “Hey Snip” on or off together. Tap to start or finish recording. Tap the glowing logo to save up to the last 90 seconds, even during a recording.\n\nChoose Microphone or Device audio directly. While listening, the mic recognises commands offline with either source. Say “Hey Snip”, wait for the beep, then say “Record”, “Stop” or “Save”.\n\nTap Play at the top for A Day of Moments, a new offline guide. Listening pauses during the guide, clip playback, editing and transcript reading.",
   "arm64": {
-    "bytes": 98845657,
-    "sha256": "f0f7ed668f610e21d8cab1571ea039f4342179a02247ae25813b5ac49919ea50"
+    "bytes": 108925969,
+    "sha256": "c3ef11d7dc6cfa4c774631f88d6bf92857ab414a0e719807458eda848f00d6a8"
   }
 }

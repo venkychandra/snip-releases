@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.1",
-  "code": 24,
+  "version": "4.2",
+  "code": 25,
   "bytes": 128059505,
-  "sha256": "d1668c67e6017d0aed166b927b615793d689125edc526758bc569d435eb6e48b",
-  "notes": "Snip It now uses two CPU threads for offline transcription to leave more room for other work on your phone. The English speech model stays the same.\n\nSee how long transcription has been running, even before the first words are ready. Longer clips also show a percentage as the app works through the audio. The timer pauses while you record.",
+  "sha256": "306a0f5e669bdb045677e54609a1570a5c230cdb6a7551d30014d82da754d5e3",
+  "notes": "Settings has a simpler layout. Choose System, Light or Dark and preview Studio and Index side by side. Your existing colour and clip layout are preserved.\n\nTo add audio, tap + in My clips. To watch How it works, tap Play at the top of the home screen.",
   "arm64": {
-    "bytes": 108925969,
-    "sha256": "73e889b4dff194bc5c208d1dc44e3aba4006fd3109bc63f1177a40ecbff42899"
+    "bytes": 108930065,
+    "sha256": "cbe4da4c01a0e7dd491cada5f12027885cc863c5057b1f85df072b920c55bf84"
   }
 }

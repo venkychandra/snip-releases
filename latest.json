@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.2",
-  "code": 25,
-  "bytes": 128059505,
-  "sha256": "306a0f5e669bdb045677e54609a1570a5c230cdb6a7551d30014d82da754d5e3",
-  "notes": "Settings has a simpler layout. Choose System, Light or Dark and preview Studio and Index side by side. Your existing colour and clip layout are preserved.\n\nTo add audio, tap + in My clips. To watch How it works, tap Play at the top of the home screen.",
+  "version": "4.3",
+  "code": 26,
+  "bytes": 128063601,
+  "sha256": "9adaa0e3d28472f08113c81e819e884127d650f5dfb69df135ed9d017988c6e0",
+  "notes": "On a fresh launch, “How to use Snip It” glows gently twice next to Play and fades away after six seconds. Tap the invitation or the Play icon to watch the offline guide. Play stays available after the invitation disappears.",
   "arm64": {
     "bytes": 108930065,
-    "sha256": "cbe4da4c01a0e7dd491cada5f12027885cc863c5057b1f85df072b920c55bf84"
+    "sha256": "6634cff0c9fd212932a9899771dbbfabd39bfdb66a82093b7460a938ee533358"
   }
 }

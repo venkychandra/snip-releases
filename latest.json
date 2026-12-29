@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.7",
-  "code": 31,
-  "bytes": 128079985,
-  "sha256": "a8bd1b92ac94fc4cde5216fc18ad1297bb97013d1a7c89c84a815f70bedc0107",
-  "notes": "Hold the sphere to turn listening on or off. The counter beside the logo shows how many seconds you can save, up to 90. Tap the logo or counter to save them. A ring and a trail of light show each gesture the first time it’s available.",
+  "version": "4.8",
+  "code": 32,
+  "bytes": 128084081,
+  "sha256": "71d9d46f345569d2316eb9f3a45c7c7560bacd452ad0e3f8776d4abd60c9e4c9",
+  "notes": "In My clips, play a clip and tap 1× to slow down or speed up playback. Choose from 0.5× to 2× in Studio or Index. Snip It remembers your speed and keeps the original pitch. Your recordings, transcripts and exports stay unchanged.",
   "arm64": {
-    "bytes": 108946449,
-    "sha256": "8a065b1009919395fd4b1e6c49d6df2e59ba755463aaf96c16a8ad16e617cefb"
+    "bytes": 108950545,
+    "sha256": "30a1522c6715625bd27950131cf2a479c74b874224cb24ce0443ae1e000a4678"
   }
 }

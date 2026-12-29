@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.4",
-  "code": 27,
+  "version": "4.4.1",
+  "code": 28,
   "bytes": 128067697,
-  "sha256": "b82bf720f9d8ceb2756e799edad00e41d491df58fb382c168f0b753e531bcae9",
-  "notes": "Delete several clips at once in Studio or Index. Tap Select or hold a clip, then choose individual clips or Select all. Search and filters limit what gets selected. Confirm once to permanently delete the recordings and their transcripts.",
+  "sha256": "bf55b76993d3052e6d34c525bf0f580510d874d36f5fbfb08d7edff355468004",
+  "notes": "The My clips count now updates immediately after you delete recordings, even when listening is off.",
   "arm64": {
     "bytes": 108938257,
-    "sha256": "cb6d9ae806a29f81a41aa2766c3b01cae8491f0d7d53a7662bf7681e5706c29d"
+    "sha256": "6880c90c9c3c40b5861cf0bd577e8a68225c676357dff68f0900992ab904062e"
   }
 }

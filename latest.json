@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.8",
-  "code": 32,
+  "version": "4.9",
+  "code": 33,
   "bytes": 128084081,
-  "sha256": "71d9d46f345569d2316eb9f3a45c7c7560bacd452ad0e3f8776d4abd60c9e4c9",
-  "notes": "In My clips, play a clip and tap 1× to slow down or speed up playback. Choose from 0.5× to 2× in Studio or Index. Snip It remembers your speed and keeps the original pitch. Your recordings, transcripts and exports stay unchanged.",
+  "sha256": "93e3ed28ad118c792bf5a4517cb6a48c9a702aa5111ecbf34229906e45ff7524",
+  "notes": "Settings → Share Snip It now introduces friends to the moments they can save, from a favourite podcast line to an idea on a morning run. The invitation links to https://venki.sh/snipit/ so they can watch the stories and choose an Android download.",
   "arm64": {
     "bytes": 108950545,
-    "sha256": "30a1522c6715625bd27950131cf2a479c74b874224cb24ce0443ae1e000a4678"
+    "sha256": "f1aec15293c0c326aac36179fa4654f3278eae0e13f2a3dae2fee4043a1f76f8"
   }
 }

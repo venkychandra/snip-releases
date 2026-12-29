@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.4.1",
-  "code": 28,
-  "bytes": 128067697,
-  "sha256": "bf55b76993d3052e6d34c525bf0f580510d874d36f5fbfb08d7edff355468004",
-  "notes": "The My clips count now updates immediately after you delete recordings, even when listening is off.",
+  "version": "4.5",
+  "code": 29,
+  "bytes": 128075889,
+  "sha256": "5382609b4382b3932768a425a1ebac25a5734189473d5fadd8c8e6a02834d573",
+  "notes": "Say “Hey Snip”, wait for the beep, then say “Start” to begin recording, “Stop” to finish and save it, or “Save” to keep up to the last 90 seconds. Say “Hey Snip” before each command.",
   "arm64": {
-    "bytes": 108938257,
-    "sha256": "6880c90c9c3c40b5861cf0bd577e8a68225c676357dff68f0900992ab904062e"
+    "bytes": 108942353,
+    "sha256": "f4abb5c38a1c9767e32113356bf2f3a931c60d86d50621ffae04fc233c7fcbeb"
   }
 }

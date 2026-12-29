@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.3",
-  "code": 26,
-  "bytes": 128063601,
-  "sha256": "9adaa0e3d28472f08113c81e819e884127d650f5dfb69df135ed9d017988c6e0",
-  "notes": "On a fresh launch, “How to use Snip It” glows gently twice next to Play and fades away after six seconds. Tap the invitation or the Play icon to watch the offline guide. Play stays available after the invitation disappears.",
+  "version": "4.4",
+  "code": 27,
+  "bytes": 128067697,
+  "sha256": "b82bf720f9d8ceb2756e799edad00e41d491df58fb382c168f0b753e531bcae9",
+  "notes": "Delete several clips at once in Studio or Index. Tap Select or hold a clip, then choose individual clips or Select all. Search and filters limit what gets selected. Confirm once to permanently delete the recordings and their transcripts.",
   "arm64": {
-    "bytes": 108930065,
-    "sha256": "6634cff0c9fd212932a9899771dbbfabd39bfdb66a82093b7460a938ee533358"
+    "bytes": 108938257,
+    "sha256": "cb6d9ae806a29f81a41aa2766c3b01cae8491f0d7d53a7662bf7681e5706c29d"
   }
 }

@@ -1,12 +1,12 @@
 {
   "package": "studio.snip",
-  "version": "4.9",
-  "code": 33,
+  "version": "5.0",
+  "code": 34,
   "bytes": 128084081,
-  "sha256": "93e3ed28ad118c792bf5a4517cb6a48c9a702aa5111ecbf34229906e45ff7524",
-  "notes": "Settings → Share Snip It now introduces friends to the moments they can save, from a favourite podcast line to an idea on a morning run. The invitation links to https://venki.sh/snipit/ so they can watch the stories and choose an Android download.",
+  "sha256": "4e73d4e9532ad005683abfb21d9e082ea64e01775038b65edb9dbcaec7676233",
+  "notes": "Share audio as usual, then paste ✂️ Snip It · https://venki.sh/snipit/ into the chat if you like. A brief reminder lets you know the signature is ready. Nothing is sent automatically. To keep your clipboard unchanged, turn off Copy signature when sharing in Settings.",
   "arm64": {
     "bytes": 108950545,
-    "sha256": "f1aec15293c0c326aac36179fa4654f3278eae0e13f2a3dae2fee4043a1f76f8"
+    "sha256": "6cb5623e70b5fb7676370fbd1621938cec7f5c07b80ecd29b8561321b61427c2"
   }
 }
